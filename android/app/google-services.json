@@ -1,0 +1,207 @@
+{
+  "project_info": {
+    "project_number": "1239463684",
+    "firebase_url": "https://oct2024-743dc-default-rtdb.firebaseio.com",
+    "project_id": "oct2024-743dc",
+    "storage_bucket": "oct2024-743dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1239463684:android:422e695125bb93b7aa4251",
+        "android_client_info": {
+          "package_name": "com.example.firebasetassk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1239463684-dbebjcmbeld7t3rrqeu18glhprfq9qqd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAN5rumrPoD7xXR4nORFzZHNzSRdCVk-tI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1239463684-dbebjcmbeld7t3rrqeu18glhprfq9qqd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1239463684-5om9v30l2ib0lsns9hg3o8kj80k2snli.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mvvmFrame"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1239463684:android:5ff7edb985d4f740aa4251",
+        "android_client_info": {
+          "package_name": "com.example.fit_good"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1239463684-dbebjcmbeld7t3rrqeu18glhprfq9qqd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAN5rumrPoD7xXR4nORFzZHNzSRdCVk-tI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1239463684-dbebjcmbeld7t3rrqeu18glhprfq9qqd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1239463684-5om9v30l2ib0lsns9hg3o8kj80k2snli.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mvvmFrame"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1239463684:android:7d7b13c88a0b78e6aa4251",
+        "android_client_info": {
+          "package_name": "com.example.mvvm_frame"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1239463684-ndmbh6qiv4g9udo4qq6cliful6qn12dq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.mvvm_frame",
+            "certificate_hash": "71dc21c1adbc8f7004eda039068f7e0cc12a207f"
+          }
+        },
+        {
+          "client_id": "1239463684-dbebjcmbeld7t3rrqeu18glhprfq9qqd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAN5rumrPoD7xXR4nORFzZHNzSRdCVk-tI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1239463684-dbebjcmbeld7t3rrqeu18glhprfq9qqd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1239463684-5om9v30l2ib0lsns9hg3o8kj80k2snli.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mvvmFrame"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1239463684:android:536d317a5a460013aa4251",
+        "android_client_info": {
+          "package_name": "com.example.mvvmnew"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1239463684-dbebjcmbeld7t3rrqeu18glhprfq9qqd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAN5rumrPoD7xXR4nORFzZHNzSRdCVk-tI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1239463684-dbebjcmbeld7t3rrqeu18glhprfq9qqd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1239463684-5om9v30l2ib0lsns9hg3o8kj80k2snli.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mvvmFrame"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1239463684:android:05d7a39711bd10a3aa4251",
+        "android_client_info": {
+          "package_name": "com.example.travelmate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1239463684-7mau0lb7cq1c0mgv8p16voo3c1n1041j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelmate",
+            "certificate_hash": "71dc21c1adbc8f7004eda039068f7e0cc12a207f"
+          }
+        },
+        {
+          "client_id": "1239463684-dbebjcmbeld7t3rrqeu18glhprfq9qqd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAN5rumrPoD7xXR4nORFzZHNzSRdCVk-tI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1239463684-dbebjcmbeld7t3rrqeu18glhprfq9qqd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1239463684-5om9v30l2ib0lsns9hg3o8kj80k2snli.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mvvmFrame"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
